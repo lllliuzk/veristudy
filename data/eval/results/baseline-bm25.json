@@ -1,0 +1,1109 @@
+{
+  "version": 1,
+  "createdAt": "2026-12-01T12:55:02.733Z",
+  "options": {
+    "retrieval": "bm25",
+    "rerank": false,
+    "parentChild": false,
+    "topK": 5
+  },
+  "summary": {
+    "hitAt5": 1,
+    "recallAt5": 1,
+    "mrr": 0.9848484848484849,
+    "outlineCoverage": 1,
+    "citationValidity": 1,
+    "refusalAccuracy": 0.9111111111111111,
+    "avgLatencyMs": 0.6402688888888861
+  },
+  "perQuery": [
+    {
+      "id": "q01",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_006",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_004"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 3.886799999999994
+    },
+    {
+      "id": "q02",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_004",
+        "doc_eval_notes_v1_006",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_002"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 0.932700000000068
+    },
+    {
+      "id": "q03",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_006",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_005"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 0.7313999999998941
+    },
+    {
+      "id": "q04",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_004",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_002"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 0.6143999999999323
+    },
+    {
+      "id": "q05",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_006",
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_004"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_006"
+      ],
+      "refused": false,
+      "latencyMs": 0.5308999999999742
+    },
+    {
+      "id": "q06",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_002",
+        "doc_eval_storage_v1_004"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 0.5738999999998668
+    },
+    {
+      "id": "q07",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_002",
+        "doc_eval_notes_v1_006",
+        "doc_eval_notes_v1_001"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 0.781400000000076
+    },
+    {
+      "id": "q08",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_004"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 0.7921000000001186
+    },
+    {
+      "id": "q09",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_002",
+        "doc_eval_notes_v1_001"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 0.5909999999998945
+    },
+    {
+      "id": "q10",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_004"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 0.5844999999999345
+    },
+    {
+      "id": "q11",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_004"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 0.49090000000001055
+    },
+    {
+      "id": "q12",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 0.5,
+      "returnedChunkIds": [
+        "doc_eval_storage_v1_003",
+        "doc_eval_notes_v1_000"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_storage_v1_003"
+      ],
+      "refused": false,
+      "latencyMs": 0.37390000000004875
+    },
+    {
+      "id": "q13",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_003"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_001"
+      ],
+      "refused": false,
+      "latencyMs": 0.3689999999999145
+    },
+    {
+      "id": "q14",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_003",
+        "doc_eval_storage_v1_004"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_001"
+      ],
+      "refused": false,
+      "latencyMs": 0.5682000000001608
+    },
+    {
+      "id": "q15",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_006",
+        "doc_eval_storage_v1_000",
+        "doc_eval_notes_v1_002"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_001"
+      ],
+      "refused": false,
+      "latencyMs": 0.49699999999984357
+    },
+    {
+      "id": "q16",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_004",
+        "doc_eval_notes_v1_002",
+        "doc_eval_notes_v1_003"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_001"
+      ],
+      "refused": false,
+      "latencyMs": 0.5231000000001131
+    },
+    {
+      "id": "q17",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_001"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_001"
+      ],
+      "refused": false,
+      "latencyMs": 0.32300000000009277
+    },
+    {
+      "id": "q18",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_001",
+        "doc_eval_storage_v1_004",
+        "doc_eval_notes_v1_005"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_001"
+      ],
+      "refused": false,
+      "latencyMs": 0.36590000000001055
+    },
+    {
+      "id": "q19",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_001",
+        "doc_eval_storage_v1_003",
+        "doc_eval_storage_v1_004",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_003"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_001"
+      ],
+      "refused": false,
+      "latencyMs": 0.4443999999998596
+    },
+    {
+      "id": "q20",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_001"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_001"
+      ],
+      "refused": false,
+      "latencyMs": 0.31550000000015643
+    },
+    {
+      "id": "q21",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_006",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_004",
+        "doc_eval_storage_v1_002"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_001"
+      ],
+      "refused": false,
+      "latencyMs": 0.6804999999999382
+    },
+    {
+      "id": "q22",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_001"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_001"
+      ],
+      "refused": false,
+      "latencyMs": 0.485300000000052
+    },
+    {
+      "id": "q23",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_004"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_001"
+      ],
+      "refused": false,
+      "latencyMs": 0.48099999999999454
+    },
+    {
+      "id": "q24",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_storage_v1_000",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_006",
+        "doc_eval_notes_v1_004"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_storage_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 0.372899999999845
+    },
+    {
+      "id": "q25",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_004",
+        "doc_eval_notes_v1_005"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_001"
+      ],
+      "refused": false,
+      "latencyMs": 0.48139999999989413
+    },
+    {
+      "id": "q26",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_002",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_005",
+        "doc_eval_storage_v1_002"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_002"
+      ],
+      "refused": false,
+      "latencyMs": 0.5030000000001564
+    },
+    {
+      "id": "q27",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_002",
+        "doc_eval_storage_v1_000",
+        "doc_eval_storage_v1_004",
+        "doc_eval_storage_v1_001",
+        "doc_eval_notes_v1_005"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_002"
+      ],
+      "refused": false,
+      "latencyMs": 0.600400000000036
+    },
+    {
+      "id": "q28",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_002",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_004",
+        "doc_eval_notes_v1_003",
+        "doc_eval_storage_v1_003"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_002"
+      ],
+      "refused": false,
+      "latencyMs": 0.5277000000000953
+    },
+    {
+      "id": "q29",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_002",
+        "doc_eval_notes_v1_005",
+        "doc_eval_storage_v1_000",
+        "doc_eval_notes_v1_003",
+        "doc_eval_storage_v1_004"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_002"
+      ],
+      "refused": false,
+      "latencyMs": 0.45280000000002474
+    },
+    {
+      "id": "q30",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_pdf_v1_000"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_pdf_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 0.4619999999999891
+    },
+    {
+      "id": "q31",
+      "query": "[REDACTED]",
+      "answerable": false,
+      "intent": "retrieve",
+      "hitAt5": false,
+      "recallAt5": 0,
+      "reciprocalRank": 0,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_004",
+        "doc_eval_notes_v1_006",
+        "doc_eval_storage_v1_000"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_005"
+      ],
+      "refused": false,
+      "latencyMs": 0.5534999999999854
+    },
+    {
+      "id": "q32",
+      "query": "[REDACTED]",
+      "answerable": false,
+      "intent": "retrieve",
+      "hitAt5": false,
+      "recallAt5": 0,
+      "reciprocalRank": 0,
+      "returnedChunkIds": [],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [],
+      "refused": true,
+      "latencyMs": 0.1895999999999276
+    },
+    {
+      "id": "q33",
+      "query": "[REDACTED]",
+      "answerable": false,
+      "intent": "retrieve",
+      "hitAt5": false,
+      "recallAt5": 0,
+      "reciprocalRank": 0,
+      "returnedChunkIds": [],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [],
+      "refused": true,
+      "latencyMs": 0.12999999999988177
+    },
+    {
+      "id": "q34",
+      "query": "[REDACTED]",
+      "answerable": false,
+      "intent": "retrieve",
+      "hitAt5": false,
+      "recallAt5": 0,
+      "reciprocalRank": 0,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_004",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_002"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_004"
+      ],
+      "refused": false,
+      "latencyMs": 0.4601999999999862
+    },
+    {
+      "id": "q35",
+      "query": "[REDACTED]",
+      "answerable": false,
+      "intent": "retrieve",
+      "hitAt5": false,
+      "recallAt5": 0,
+      "reciprocalRank": 0,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_000"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_001"
+      ],
+      "refused": false,
+      "latencyMs": 0.3734999999999218
+    },
+    {
+      "id": "q36",
+      "query": "[REDACTED]",
+      "answerable": false,
+      "intent": "retrieve",
+      "hitAt5": false,
+      "recallAt5": 0,
+      "reciprocalRank": 0,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_001"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_001"
+      ],
+      "refused": false,
+      "latencyMs": 0.4212999999999738
+    },
+    {
+      "id": "q37",
+      "query": "[REDACTED]",
+      "answerable": false,
+      "intent": "retrieve",
+      "hitAt5": false,
+      "recallAt5": 0,
+      "reciprocalRank": 0,
+      "returnedChunkIds": [],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [],
+      "refused": true,
+      "latencyMs": 0.14030000000002474
+    },
+    {
+      "id": "q38",
+      "query": "[REDACTED]",
+      "answerable": false,
+      "intent": "retrieve",
+      "hitAt5": false,
+      "recallAt5": 0,
+      "reciprocalRank": 0,
+      "returnedChunkIds": [],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [],
+      "refused": true,
+      "latencyMs": 0.22620000000006257
+    },
+    {
+      "id": "q39",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "outline",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_002",
+        "doc_eval_notes_v1_002",
+        "doc_eval_notes_v1_002",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_004",
+        "doc_eval_notes_v1_004",
+        "doc_eval_notes_v1_004",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_006"
+      ],
+      "returnedSectionPaths": [
+        "section_1",
+        "section_2",
+        "section_3",
+        "section_4",
+        "section_5",
+        "section_6",
+        "section_7",
+        "section_8",
+        "section_9",
+        "section_10",
+        "section_11",
+        "section_12",
+        "section_13",
+        "section_14",
+        "section_15",
+        "section_16",
+        "section_17",
+        "section_18",
+        "section_19",
+        "section_20"
+      ],
+      "sectionCoverage": 1,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 1.5546999999999116
+    },
+    {
+      "id": "q40",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "outline",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_002",
+        "doc_eval_notes_v1_002",
+        "doc_eval_notes_v1_002",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_004",
+        "doc_eval_notes_v1_004",
+        "doc_eval_notes_v1_004",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_006",
+        "doc_eval_pdf_v1_000",
+        "doc_eval_storage_v1_000",
+        "doc_eval_storage_v1_001",
+        "doc_eval_storage_v1_002",
+        "doc_eval_storage_v1_003",
+        "doc_eval_storage_v1_004"
+      ],
+      "returnedSectionPaths": [
+        "section_1",
+        "section_2",
+        "section_3",
+        "section_4",
+        "section_5",
+        "section_6",
+        "section_7",
+        "section_8",
+        "section_9",
+        "section_10",
+        "section_11",
+        "section_12",
+        "section_13",
+        "section_14",
+        "section_15",
+        "section_16",
+        "section_17",
+        "section_18",
+        "section_19",
+        "section_20"
+      ],
+      "sectionCoverage": 1,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 1.9598000000000866
+    },
+    {
+      "id": "q41",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "outline",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_002",
+        "doc_eval_notes_v1_002",
+        "doc_eval_notes_v1_002",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_004",
+        "doc_eval_notes_v1_004",
+        "doc_eval_notes_v1_004",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_006",
+        "doc_eval_pdf_v1_000",
+        "doc_eval_storage_v1_000",
+        "doc_eval_storage_v1_001",
+        "doc_eval_storage_v1_002",
+        "doc_eval_storage_v1_003",
+        "doc_eval_storage_v1_004"
+      ],
+      "returnedSectionPaths": [
+        "section_1",
+        "section_2",
+        "section_3",
+        "section_4",
+        "section_5",
+        "section_6",
+        "section_7",
+        "section_8",
+        "section_9",
+        "section_10",
+        "section_11",
+        "section_12",
+        "section_13",
+        "section_14",
+        "section_15",
+        "section_16",
+        "section_17",
+        "section_18",
+        "section_19",
+        "section_20"
+      ],
+      "sectionCoverage": 1,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 0.7871999999999844
+    },
+    {
+      "id": "q42",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_storage_v1_000",
+        "doc_eval_storage_v1_004",
+        "doc_eval_storage_v1_001",
+        "doc_eval_storage_v1_003",
+        "doc_eval_storage_v1_002"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_storage_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 0.56899999999996
+    },
+    {
+      "id": "q43",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_storage_v1_002",
+        "doc_eval_storage_v1_001",
+        "doc_eval_storage_v1_000",
+        "doc_eval_storage_v1_003",
+        "doc_eval_storage_v1_004"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_storage_v1_002"
+      ],
+      "refused": false,
+      "latencyMs": 0.6832000000001699
+    },
+    {
+      "id": "q44",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_storage_v1_004",
+        "doc_eval_storage_v1_003",
+        "doc_eval_storage_v1_000",
+        "doc_eval_storage_v1_001",
+        "doc_eval_storage_v1_002"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_storage_v1_004"
+      ],
+      "refused": false,
+      "latencyMs": 0.8025000000000091
+    },
+    {
+      "id": "q45",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "outline",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_storage_v1_000",
+        "doc_eval_storage_v1_001",
+        "doc_eval_storage_v1_002",
+        "doc_eval_storage_v1_003",
+        "doc_eval_storage_v1_004"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": 1,
+      "pageCoverage": 1,
+      "citedChunkIds": [
+        "doc_eval_storage_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 0.6240999999999985
+    }
+  ]
+}

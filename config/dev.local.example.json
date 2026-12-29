@@ -1,0 +1,10 @@
+{
+  "nodeDir": "C:\\path\\to\\node24",
+  "rerank": {
+    "cwd": "C:\\path\\to\\local-rerank",
+    "command": "C:\\path\\to\\local-rerank\\.venv\\Scripts\\uvicorn.exe",
+    "args": ["app:app", "--host", "127.0.0.1", "--port", "8000"],
+    "healthUrl": "http://127.0.0.1:8000/health",
+    "timeoutMs": 180000
+  }
+}

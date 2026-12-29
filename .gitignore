@@ -1,0 +1,40 @@
+node_modules/
+dist/
+coverage/
+.npm-cache/
+*.tsbuildinfo
+
+# local config (contains no secrets, but is machine specific)
+config/config.json
+config/dev.local.json
+
+# runtime data
+data/study.db
+data/study.db-*
+data/app.db
+data/app.db-*
+data/logs/
+data/courses/
+data/pi-workspace/
+data/notes/
+data/notes-snapshots/
+data/sessions/
+data/procedures/
+data/procedures-history/
+data/eval/local/
+data/eval/results/*.json
+!data/eval/results/baseline-*.json
+
+# env
+.env
+.env.*
+!.env.example
+
+# misc
+*.log
+.DS_Store
+pi-info.json
+__pycache__/
+*.py[cod]
+.agents/
+.claude/

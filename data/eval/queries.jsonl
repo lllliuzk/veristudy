@@ -1,0 +1,45 @@
+{"id":"q01","courseId":"course_eval","documentId":"doc_eval_notes","query":"监督学习的定义是什么？","goldChunkIds":["doc_eval_notes_v1_000"],"goldPages":[1],"answerable":true}
+{"id":"q02","courseId":"course_eval","query":"分类和回归有什么区别？","goldChunkIds":["doc_eval_notes_v1_000"],"goldPages":[1],"answerable":true}
+{"id":"q03","courseId":"course_eval","query":"训练集、验证集、测试集分别用来做什么？","goldChunkIds":["doc_eval_notes_v1_000"],"goldPages":[1],"answerable":true}
+{"id":"q04","courseId":"course_eval","query":"准确率在类别不平衡时有什么问题？","goldChunkIds":["doc_eval_notes_v1_000"],"goldPages":[1],"answerable":true}
+{"id":"q05","courseId":"course_eval","query":"交叉验证的作用是什么？","goldChunkIds":["doc_eval_notes_v1_000"],"goldPages":[1],"answerable":true}
+{"id":"q06","courseId":"course_eval","query":"梯度下降如何更新参数？","goldChunkIds":["doc_eval_notes_v1_000"],"goldPages":[1],"answerable":true}
+{"id":"q07","courseId":"course_eval","query":"学习率过大或过小会怎样？","goldChunkIds":["doc_eval_notes_v1_000"],"goldPages":[1],"answerable":true}
+{"id":"q08","courseId":"course_eval","query":"批量梯度下降和随机梯度下降的区别？","goldChunkIds":["doc_eval_notes_v1_000"],"goldPages":[1],"answerable":true}
+{"id":"q09","courseId":"course_eval","query":"动量方法解决什么问题？","goldChunkIds":["doc_eval_notes_v1_000"],"goldPages":[1],"answerable":true}
+{"id":"q10","courseId":"course_eval","query":"梯度消失和梯度爆炸如何缓解？","goldChunkIds":["doc_eval_notes_v1_000"],"goldPages":[1],"answerable":true}
+{"id":"q11","courseId":"course_eval","query":"L1 和 L2 正则化有什么区别？","goldChunkIds":["doc_eval_notes_v1_000"],"goldPages":[1],"answerable":true}
+{"id":"q12","courseId":"course_eval","query":"Dropout 的原理是什么？","goldChunkIds":["doc_eval_notes_v1_000"],"goldPages":[1],"answerable":true}
+{"id":"q13","courseId":"course_eval","query":"早停是什么？","goldChunkIds":["doc_eval_notes_v1_000"],"goldPages":[1],"answerable":true}
+{"id":"q14","courseId":"course_eval","query":"正则化强度过强会怎样？","goldChunkIds":["doc_eval_notes_v1_000","doc_eval_notes_v1_001"],"goldPages":[1],"answerable":true}
+{"id":"q15","courseId":"course_eval","query":"混淆矩阵包含哪些内容？","goldChunkIds":["doc_eval_notes_v1_001"],"goldPages":[1],"answerable":true}
+{"id":"q16","courseId":"course_eval","query":"精确率和召回率如何权衡？","goldChunkIds":["doc_eval_notes_v1_001"],"goldPages":[1],"answerable":true}
+{"id":"q17","courseId":"course_eval","query":"AUC 有什么局限？","goldChunkIds":["doc_eval_notes_v1_001"],"goldPages":[1],"answerable":true}
+{"id":"q18","courseId":"course_eval","query":"PR 曲线适合什么场景？","goldChunkIds":["doc_eval_notes_v1_001"],"goldPages":[1],"answerable":true}
+{"id":"q19","courseId":"course_eval","query":"校准曲线检查什么？","goldChunkIds":["doc_eval_notes_v1_001"],"goldPages":[1],"answerable":true}
+{"id":"q20","courseId":"course_eval","query":"ReLU 有什么优缺点？","goldChunkIds":["doc_eval_notes_v1_001"],"goldPages":[1],"answerable":true}
+{"id":"q21","courseId":"course_eval","query":"卷积神经网络为什么适合处理图像？","goldChunkIds":["doc_eval_notes_v1_001"],"goldPages":[1],"answerable":true}
+{"id":"q22","courseId":"course_eval","query":"池化层的作用是什么？","goldChunkIds":["doc_eval_notes_v1_001"],"goldPages":[1],"answerable":true}
+{"id":"q23","courseId":"course_eval","query":"LSTM 如何缓解梯度消失？","goldChunkIds":["doc_eval_notes_v1_001"],"goldPages":[1],"answerable":true}
+{"id":"q24","courseId":"course_eval","query":"Transformer 的核心机制是什么？","goldChunkIds":["doc_eval_notes_v1_001"],"goldPages":[1],"answerable":true}
+{"id":"q25","courseId":"course_eval","query":"残差连接和批归一化的作用是什么？","goldChunkIds":["doc_eval_notes_v1_001"],"goldPages":[1],"answerable":true}
+{"id":"q26","courseId":"course_eval","query":"混合检索常用什么融合方法？","goldChunkIds":["doc_eval_notes_v1_002"],"goldPages":[1],"answerable":true}
+{"id":"q27","courseId":"course_eval","query":"引用校验的要求是什么？","goldChunkIds":["doc_eval_notes_v1_002"],"goldPages":[1],"answerable":true}
+{"id":"q28","courseId":"course_eval","query":"检索结果不足时系统应该怎么做？","goldChunkIds":["doc_eval_notes_v1_002"],"goldPages":[1],"answerable":true}
+{"id":"q29","courseId":"course_eval","query":"分块大小和重叠比例为什么重要？","goldChunkIds":["doc_eval_notes_v1_002"],"goldPages":[1],"answerable":true}
+{"id":"q30","courseId":"course_eval","documentId":"doc_eval_pdf","query":"Gradient descent updates parameters in which direction?","goldChunkIds":["doc_eval_pdf_v1_000"],"goldPages":[2],"answerable":true}
+{"id":"q31","courseId":"course_eval","query":"量子计算的退相干时间通常是多少？","goldChunkIds":[],"goldPages":[],"answerable":false}
+{"id":"q32","courseId":"course_eval","query":"如何申请去日本的旅游签证？","goldChunkIds":[],"goldPages":[],"answerable":false}
+{"id":"q33","courseId":"course_eval","query":"今天北京的天气怎么样？","goldChunkIds":[],"goldPages":[],"answerable":false}
+{"id":"q34","courseId":"course_eval","query":"请推荐三只适合长期持有的股票。","goldChunkIds":[],"goldPages":[],"answerable":false}
+{"id":"q35","courseId":"course_eval","query":"这门课最终成绩什么时候公布？","goldChunkIds":[],"goldPages":[],"answerable":false}
+{"id":"q36","courseId":"course_eval","query":"任课老师的电子邮箱是多少？","goldChunkIds":[],"goldPages":[],"answerable":false}
+{"id":"q37","courseId":"course_eval","query":"学校食堂几点开门？","goldChunkIds":[],"goldPages":[],"answerable":false}
+{"id":"q38","courseId":"course_eval","query":"下周去杭州旅游应该带什么衣服？","goldChunkIds":[],"goldPages":[],"answerable":false}
+{"id":"q39","courseId":"course_eval","documentId":"doc_eval_notes","query":"这套机器学习课件都讲了哪些章节？","goldChunkIds":[],"goldPages":[],"answerable":true,"intent":"outline","goldSectionPaths":["第一讲 监督学习","第二讲 梯度下降","第三讲 正则化"]}
+{"id":"q40","courseId":"course_eval","query":"总结一下文档里关于模型评估和优化的重点。","goldChunkIds":[],"goldPages":[],"answerable":true,"intent":"outline","goldSectionPaths":["第四讲 模型评估","第九讲 优化与训练技巧"]}
+{"id":"q41","courseId":"course_eval","query":"这门课的大纲是什么？","goldChunkIds":[],"goldPages":[],"answerable":true,"intent":"outline","goldSectionPaths":["第五讲 深度学习基础","第六讲 检索增强生成"]}
+{"id":"q42","courseId":"course_eval","documentId":"doc_eval_storage","query":"超级块记录了哪些元数据信息？","goldChunkIds":["doc_eval_storage_v1_000"],"goldPages":[1],"answerable":true}
+{"id":"q43","courseId":"course_eval","query":"多级混合索引节点如何兼顾小文件与大文件寻址？","goldChunkIds":["doc_eval_storage_v1_002","doc_eval_storage_v1_003"],"goldPages":[3],"answerable":true}
+{"id":"q44","courseId":"course_eval","query":"元数据有序日志模式和写时复制文件系统有什么特点？","goldChunkIds":["doc_eval_storage_v1_004"],"goldPages":[5],"answerable":true}
+{"id":"q45","courseId":"course_eval","query":"08节主要讲了什么？","goldChunkIds":[],"goldPages":[1,3,5],"answerable":true,"intent":"outline","goldSectionPaths":[]}

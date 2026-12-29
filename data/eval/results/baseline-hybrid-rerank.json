@@ -1,0 +1,1804 @@
+{
+  "version": 1,
+  "createdAt": "2026-12-01T12:56:46.011Z",
+  "options": {
+    "retrieval": "hybrid",
+    "rerank": true,
+    "parentChild": false,
+    "topK": 5
+  },
+  "summary": {
+    "hitAt5": 1,
+    "recallAt5": 1,
+    "mrr": 0.9848484848484849,
+    "outlineCoverage": 1,
+    "citationValidity": 1,
+    "refusalAccuracy": 0.8222222222222222,
+    "avgLatencyMs": 2.118122222222216,
+    "rerankQuantiles": {
+      "all": {
+        "count": 507,
+        "min": 0.05,
+        "p10": 0.05,
+        "p50": 0.05,
+        "p90": 0.2769,
+        "max": 0.7847
+      },
+      "answerableTop1": {
+        "count": 33,
+        "min": 0.1786,
+        "p10": 0.2437,
+        "p50": 0.4399,
+        "p90": 0.6065,
+        "max": 0.7847
+      },
+      "unanswerableTop1": {
+        "count": 8,
+        "min": 0.05,
+        "p10": 0.05,
+        "p50": 0.0825,
+        "p90": 0.2009,
+        "max": 0.2731
+      },
+      "relevantHits": {
+        "count": 140,
+        "min": 0.05,
+        "p10": 0.05,
+        "p50": 0.222,
+        "p90": 0.474,
+        "max": 0.7847
+      },
+      "irrelevantHits": {
+        "count": 367,
+        "min": 0.05,
+        "p10": 0.05,
+        "p50": 0.05,
+        "p90": 0.136,
+        "max": 0.2731
+      }
+    }
+  },
+  "perQuery": [
+    {
+      "id": "q01",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_006",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_001"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 6.264299999999821,
+      "rerankScores": {
+        "doc_eval_notes_v1_000": 0.3084,
+        "doc_eval_notes_v1_003": 0.222,
+        "doc_eval_notes_v1_006": 0.1365,
+        "doc_eval_notes_v1_005": 0.1361,
+        "doc_eval_notes_v1_001": 0.1361,
+        "doc_eval_notes_v1_002": 0.136,
+        "doc_eval_notes_v1_004": 0.136
+      }
+    },
+    {
+      "id": "q02",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_006",
+        "doc_eval_notes_v1_004",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_002"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 3.6444000000001324,
+      "rerankScores": {
+        "doc_eval_notes_v1_000": 0.3945,
+        "doc_eval_notes_v1_006": 0.223,
+        "doc_eval_notes_v1_004": 0.222,
+        "doc_eval_notes_v1_005": 0.1361,
+        "doc_eval_notes_v1_002": 0.136,
+        "doc_eval_storage_v1_000": 0.05,
+        "doc_eval_storage_v1_004": 0.05,
+        "doc_eval_notes_v1_001": 0.05,
+        "doc_eval_pdf_v1_000": 0.05,
+        "doc_eval_storage_v1_002": 0.05,
+        "doc_eval_notes_v1_003": 0.05,
+        "doc_eval_storage_v1_001": 0.05,
+        "doc_eval_storage_v1_003": 0.05
+      }
+    },
+    {
+      "id": "q03",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_006",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_005"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 2.3593000000000757,
+      "rerankScores": {
+        "doc_eval_notes_v1_000": 0.4698,
+        "doc_eval_notes_v1_001": 0.3495,
+        "doc_eval_notes_v1_006": 0.2914,
+        "doc_eval_notes_v1_003": 0.2893,
+        "doc_eval_notes_v1_005": 0.1699,
+        "doc_eval_notes_v1_004": 0.1697,
+        "doc_eval_notes_v1_002": 0.1099,
+        "doc_eval_pdf_v1_000": 0.05,
+        "doc_eval_storage_v1_000": 0.05,
+        "doc_eval_storage_v1_003": 0.05,
+        "doc_eval_storage_v1_002": 0.05,
+        "doc_eval_storage_v1_001": 0.05,
+        "doc_eval_storage_v1_004": 0.05
+      }
+    },
+    {
+      "id": "q04",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_004",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_003"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 2.193899999999985,
+      "rerankScores": {
+        "doc_eval_notes_v1_000": 0.6077,
+        "doc_eval_notes_v1_001": 0.3842,
+        "doc_eval_notes_v1_004": 0.217,
+        "doc_eval_notes_v1_005": 0.1615,
+        "doc_eval_notes_v1_003": 0.1613,
+        "doc_eval_notes_v1_006": 0.1061,
+        "doc_eval_notes_v1_002": 0.1057,
+        "doc_eval_storage_v1_001": 0.05,
+        "doc_eval_storage_v1_004": 0.05,
+        "doc_eval_pdf_v1_000": 0.05,
+        "doc_eval_storage_v1_002": 0.05,
+        "doc_eval_storage_v1_003": 0.05,
+        "doc_eval_storage_v1_000": 0.05
+      }
+    },
+    {
+      "id": "q05",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_006",
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_004"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_006"
+      ],
+      "refused": false,
+      "latencyMs": 2.310699999999997,
+      "rerankScores": {
+        "doc_eval_notes_v1_006": 0.3095,
+        "doc_eval_notes_v1_000": 0.3084,
+        "doc_eval_notes_v1_005": 0.3084,
+        "doc_eval_notes_v1_001": 0.1361,
+        "doc_eval_notes_v1_004": 0.136,
+        "doc_eval_notes_v1_003": 0.136,
+        "doc_eval_storage_v1_003": 0.05,
+        "doc_eval_pdf_v1_000": 0.05,
+        "doc_eval_notes_v1_002": 0.05,
+        "doc_eval_storage_v1_001": 0.05,
+        "doc_eval_storage_v1_002": 0.05,
+        "doc_eval_storage_v1_000": 0.05,
+        "doc_eval_storage_v1_004": 0.05
+      }
+    },
+    {
+      "id": "q06",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_003",
+        "doc_eval_storage_v1_004",
+        "doc_eval_notes_v1_006"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 2.19399999999996,
+      "rerankScores": {
+        "doc_eval_notes_v1_000": 0.5667,
+        "doc_eval_notes_v1_001": 0.3082,
+        "doc_eval_notes_v1_003": 0.222,
+        "doc_eval_storage_v1_004": 0.137,
+        "doc_eval_notes_v1_006": 0.1365,
+        "doc_eval_storage_v1_003": 0.1361,
+        "doc_eval_notes_v1_002": 0.136,
+        "doc_eval_storage_v1_000": 0.05,
+        "doc_eval_notes_v1_005": 0.05,
+        "doc_eval_pdf_v1_000": 0.05,
+        "doc_eval_notes_v1_004": 0.05,
+        "doc_eval_storage_v1_002": 0.05,
+        "doc_eval_storage_v1_001": 0.05
+      }
+    },
+    {
+      "id": "q07",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_002",
+        "doc_eval_notes_v1_006",
+        "doc_eval_notes_v1_005"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 2.8659000000000106,
+      "rerankScores": {
+        "doc_eval_notes_v1_000": 0.4381,
+        "doc_eval_notes_v1_003": 0.2825,
+        "doc_eval_notes_v1_002": 0.205,
+        "doc_eval_notes_v1_006": 0.128,
+        "doc_eval_notes_v1_005": 0.1276,
+        "doc_eval_notes_v1_001": 0.1276,
+        "doc_eval_notes_v1_004": 0.1275,
+        "doc_eval_storage_v1_001": 0.05,
+        "doc_eval_storage_v1_003": 0.05,
+        "doc_eval_storage_v1_004": 0.05,
+        "doc_eval_pdf_v1_000": 0.05,
+        "doc_eval_storage_v1_002": 0.05,
+        "doc_eval_storage_v1_000": 0.05
+      }
+    },
+    {
+      "id": "q08",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_001",
+        "doc_eval_storage_v1_004"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 2.5271999999999935,
+      "rerankScores": {
+        "doc_eval_notes_v1_000": 0.5041,
+        "doc_eval_notes_v1_003": 0.2442,
+        "doc_eval_notes_v1_005": 0.1797,
+        "doc_eval_notes_v1_001": 0.1796,
+        "doc_eval_storage_v1_004": 0.1158,
+        "doc_eval_notes_v1_006": 0.1152,
+        "doc_eval_storage_v1_001": 0.1151,
+        "doc_eval_notes_v1_002": 0.1148,
+        "doc_eval_notes_v1_004": 0.1148,
+        "doc_eval_storage_v1_003": 0.1148,
+        "doc_eval_storage_v1_000": 0.05,
+        "doc_eval_storage_v1_002": 0.05,
+        "doc_eval_pdf_v1_000": 0.05
+      }
+    },
+    {
+      "id": "q09",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_006",
+        "doc_eval_notes_v1_001"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 2.1239000000000487,
+      "rerankScores": {
+        "doc_eval_notes_v1_000": 0.3945,
+        "doc_eval_notes_v1_005": 0.2222,
+        "doc_eval_notes_v1_003": 0.222,
+        "doc_eval_notes_v1_006": 0.1365,
+        "doc_eval_notes_v1_001": 0.1361,
+        "doc_eval_notes_v1_002": 0.136,
+        "doc_eval_notes_v1_004": 0.136,
+        "doc_eval_storage_v1_001": 0.05,
+        "doc_eval_storage_v1_004": 0.05,
+        "doc_eval_storage_v1_002": 0.05,
+        "doc_eval_pdf_v1_000": 0.05,
+        "doc_eval_storage_v1_000": 0.05,
+        "doc_eval_storage_v1_003": 0.05
+      }
+    },
+    {
+      "id": "q10",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_004",
+        "doc_eval_storage_v1_000"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 2.5149999999998727,
+      "rerankScores": {
+        "doc_eval_notes_v1_000": 0.6153,
+        "doc_eval_notes_v1_001": 0.3324,
+        "doc_eval_notes_v1_003": 0.3321,
+        "doc_eval_notes_v1_004": 0.1206,
+        "doc_eval_storage_v1_000": 0.05,
+        "doc_eval_notes_v1_006": 0.05,
+        "doc_eval_notes_v1_005": 0.05,
+        "doc_eval_storage_v1_002": 0.05,
+        "doc_eval_notes_v1_002": 0.05,
+        "doc_eval_storage_v1_004": 0.05,
+        "doc_eval_storage_v1_003": 0.05,
+        "doc_eval_storage_v1_001": 0.05,
+        "doc_eval_pdf_v1_000": 0.05
+      }
+    },
+    {
+      "id": "q11",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_004",
+        "doc_eval_pdf_v1_000"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 2.1347999999998137,
+      "rerankScores": {
+        "doc_eval_notes_v1_000": 0.3605,
+        "doc_eval_notes_v1_001": 0.2827,
+        "doc_eval_notes_v1_003": 0.205,
+        "doc_eval_notes_v1_004": 0.1275,
+        "doc_eval_pdf_v1_000": 0.05,
+        "doc_eval_storage_v1_003": 0.05,
+        "doc_eval_notes_v1_002": 0.05,
+        "doc_eval_storage_v1_001": 0.05,
+        "doc_eval_storage_v1_002": 0.05,
+        "doc_eval_notes_v1_006": 0.05,
+        "doc_eval_storage_v1_000": 0.05,
+        "doc_eval_storage_v1_004": 0.05,
+        "doc_eval_notes_v1_005": 0.05
+      }
+    },
+    {
+      "id": "q12",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 0.5,
+      "returnedChunkIds": [
+        "doc_eval_storage_v1_003",
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_002",
+        "doc_eval_notes_v1_004",
+        "doc_eval_storage_v1_000"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_storage_v1_003"
+      ],
+      "refused": false,
+      "latencyMs": 1.856899999999996,
+      "rerankScores": {
+        "doc_eval_storage_v1_003": 0.1786,
+        "doc_eval_notes_v1_000": 0.1786,
+        "doc_eval_notes_v1_002": 0.05,
+        "doc_eval_notes_v1_004": 0.05,
+        "doc_eval_storage_v1_000": 0.05,
+        "doc_eval_notes_v1_003": 0.05,
+        "doc_eval_notes_v1_006": 0.05,
+        "doc_eval_storage_v1_001": 0.05,
+        "doc_eval_notes_v1_001": 0.05,
+        "doc_eval_storage_v1_002": 0.05,
+        "doc_eval_storage_v1_004": 0.05,
+        "doc_eval_notes_v1_005": 0.05,
+        "doc_eval_pdf_v1_000": 0.05
+      }
+    },
+    {
+      "id": "q13",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_003",
+        "doc_eval_pdf_v1_000",
+        "doc_eval_storage_v1_004"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 1.7569999999998345,
+      "rerankScores": {
+        "doc_eval_notes_v1_000": 0.4347,
+        "doc_eval_notes_v1_001": 0.4346,
+        "doc_eval_notes_v1_003": 0.2422,
+        "doc_eval_pdf_v1_000": 0.05,
+        "doc_eval_storage_v1_004": 0.05,
+        "doc_eval_notes_v1_002": 0.05,
+        "doc_eval_storage_v1_002": 0.05,
+        "doc_eval_storage_v1_001": 0.05,
+        "doc_eval_notes_v1_005": 0.05,
+        "doc_eval_notes_v1_004": 0.05,
+        "doc_eval_storage_v1_003": 0.05,
+        "doc_eval_notes_v1_006": 0.05,
+        "doc_eval_storage_v1_000": 0.05
+      }
+    },
+    {
+      "id": "q14",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_003",
+        "doc_eval_storage_v1_004",
+        "doc_eval_storage_v1_001"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 2.8676000000000386,
+      "rerankScores": {
+        "doc_eval_notes_v1_000": 0.4806,
+        "doc_eval_notes_v1_001": 0.4803,
+        "doc_eval_notes_v1_003": 0.222,
+        "doc_eval_storage_v1_004": 0.137,
+        "doc_eval_storage_v1_001": 0.05,
+        "doc_eval_pdf_v1_000": 0.05,
+        "doc_eval_storage_v1_003": 0.05,
+        "doc_eval_notes_v1_004": 0.05,
+        "doc_eval_storage_v1_000": 0.05,
+        "doc_eval_storage_v1_002": 0.05,
+        "doc_eval_notes_v1_006": 0.05,
+        "doc_eval_notes_v1_002": 0.05,
+        "doc_eval_notes_v1_005": 0.05
+      }
+    },
+    {
+      "id": "q15",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_006",
+        "doc_eval_notes_v1_004",
+        "doc_eval_notes_v1_002"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_001"
+      ],
+      "refused": false,
+      "latencyMs": 2.276600000000144,
+      "rerankScores": {
+        "doc_eval_notes_v1_001": 0.3942,
+        "doc_eval_notes_v1_000": 0.3084,
+        "doc_eval_notes_v1_006": 0.223,
+        "doc_eval_notes_v1_004": 0.222,
+        "doc_eval_notes_v1_002": 0.222,
+        "doc_eval_storage_v1_000": 0.1368,
+        "doc_eval_storage_v1_002": 0.1364,
+        "doc_eval_notes_v1_003": 0.136,
+        "doc_eval_storage_v1_003": 0.05,
+        "doc_eval_storage_v1_001": 0.05,
+        "doc_eval_notes_v1_005": 0.05,
+        "doc_eval_storage_v1_004": 0.05,
+        "doc_eval_pdf_v1_000": 0.05
+      }
+    },
+    {
+      "id": "q16",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_004",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_002"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_001"
+      ],
+      "refused": false,
+      "latencyMs": 1.9361999999998716,
+      "rerankScores": {
+        "doc_eval_notes_v1_001": 0.5929,
+        "doc_eval_notes_v1_000": 0.4381,
+        "doc_eval_notes_v1_004": 0.205,
+        "doc_eval_notes_v1_003": 0.1275,
+        "doc_eval_notes_v1_002": 0.1275,
+        "doc_eval_storage_v1_004": 0.05,
+        "doc_eval_storage_v1_002": 0.05,
+        "doc_eval_notes_v1_006": 0.05,
+        "doc_eval_pdf_v1_000": 0.05,
+        "doc_eval_storage_v1_001": 0.05,
+        "doc_eval_storage_v1_000": 0.05,
+        "doc_eval_notes_v1_005": 0.05,
+        "doc_eval_storage_v1_003": 0.05
+      }
+    },
+    {
+      "id": "q17",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_001",
+        "doc_eval_storage_v1_000",
+        "doc_eval_notes_v1_004",
+        "doc_eval_notes_v1_000",
+        "doc_eval_storage_v1_002"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_001"
+      ],
+      "refused": false,
+      "latencyMs": 1.8574999999998454,
+      "rerankScores": {
+        "doc_eval_notes_v1_001": 0.2041,
+        "doc_eval_storage_v1_000": 0.05,
+        "doc_eval_notes_v1_004": 0.05,
+        "doc_eval_notes_v1_000": 0.05,
+        "doc_eval_storage_v1_002": 0.05,
+        "doc_eval_notes_v1_006": 0.05,
+        "doc_eval_notes_v1_005": 0.05,
+        "doc_eval_storage_v1_001": 0.05,
+        "doc_eval_storage_v1_004": 0.05,
+        "doc_eval_notes_v1_003": 0.05,
+        "doc_eval_pdf_v1_000": 0.05,
+        "doc_eval_notes_v1_002": 0.05,
+        "doc_eval_storage_v1_003": 0.05
+      }
+    },
+    {
+      "id": "q18",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_001",
+        "doc_eval_storage_v1_004",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_006",
+        "doc_eval_notes_v1_003"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_001"
+      ],
+      "refused": false,
+      "latencyMs": 1.789199999999937,
+      "rerankScores": {
+        "doc_eval_notes_v1_001": 0.4367,
+        "doc_eval_storage_v1_004": 0.1476,
+        "doc_eval_notes_v1_005": 0.1467,
+        "doc_eval_notes_v1_006": 0.05,
+        "doc_eval_notes_v1_003": 0.05,
+        "doc_eval_storage_v1_000": 0.05,
+        "doc_eval_storage_v1_003": 0.05,
+        "doc_eval_notes_v1_004": 0.05,
+        "doc_eval_storage_v1_002": 0.05,
+        "doc_eval_notes_v1_000": 0.05,
+        "doc_eval_storage_v1_001": 0.05,
+        "doc_eval_notes_v1_002": 0.05,
+        "doc_eval_pdf_v1_000": 0.05
+      }
+    },
+    {
+      "id": "q19",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_001",
+        "doc_eval_storage_v1_004",
+        "doc_eval_notes_v1_005",
+        "doc_eval_storage_v1_003",
+        "doc_eval_notes_v1_003"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_001"
+      ],
+      "refused": false,
+      "latencyMs": 1.955900000000156,
+      "rerankScores": {
+        "doc_eval_notes_v1_001": 0.6017,
+        "doc_eval_storage_v1_004": 0.1613,
+        "doc_eval_notes_v1_005": 0.1604,
+        "doc_eval_storage_v1_003": 0.1603,
+        "doc_eval_notes_v1_003": 0.1603,
+        "doc_eval_notes_v1_002": 0.05,
+        "doc_eval_storage_v1_001": 0.05,
+        "doc_eval_storage_v1_002": 0.05,
+        "doc_eval_notes_v1_004": 0.05,
+        "doc_eval_pdf_v1_000": 0.05,
+        "doc_eval_storage_v1_000": 0.05,
+        "doc_eval_notes_v1_006": 0.05,
+        "doc_eval_notes_v1_000": 0.05
+      }
+    },
+    {
+      "id": "q20",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_001",
+        "doc_eval_storage_v1_000",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_006",
+        "doc_eval_notes_v1_004"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_001"
+      ],
+      "refused": false,
+      "latencyMs": 1.7731000000001131,
+      "rerankScores": {
+        "doc_eval_notes_v1_001": 0.1786,
+        "doc_eval_storage_v1_000": 0.05,
+        "doc_eval_notes_v1_003": 0.05,
+        "doc_eval_notes_v1_006": 0.05,
+        "doc_eval_notes_v1_004": 0.05,
+        "doc_eval_storage_v1_003": 0.05,
+        "doc_eval_notes_v1_000": 0.05,
+        "doc_eval_storage_v1_001": 0.05,
+        "doc_eval_notes_v1_005": 0.05,
+        "doc_eval_storage_v1_002": 0.05,
+        "doc_eval_notes_v1_002": 0.05,
+        "doc_eval_storage_v1_004": 0.05,
+        "doc_eval_pdf_v1_000": 0.05
+      }
+    },
+    {
+      "id": "q21",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_006",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_004",
+        "doc_eval_storage_v1_002"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_001"
+      ],
+      "refused": false,
+      "latencyMs": 2.4909999999999854,
+      "rerankScores": {
+        "doc_eval_notes_v1_001": 0.5512,
+        "doc_eval_notes_v1_006": 0.3307,
+        "doc_eval_notes_v1_005": 0.3288,
+        "doc_eval_notes_v1_004": 0.2726,
+        "doc_eval_storage_v1_002": 0.1622,
+        "doc_eval_storage_v1_001": 0.162,
+        "doc_eval_notes_v1_000": 0.1615,
+        "doc_eval_notes_v1_003": 0.1056,
+        "doc_eval_storage_v1_004": 0.05,
+        "doc_eval_storage_v1_000": 0.05,
+        "doc_eval_pdf_v1_000": 0.05,
+        "doc_eval_notes_v1_002": 0.05,
+        "doc_eval_storage_v1_003": 0.05
+      }
+    },
+    {
+      "id": "q22",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_006",
+        "doc_eval_storage_v1_000",
+        "doc_eval_notes_v1_005",
+        "doc_eval_storage_v1_002"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_001"
+      ],
+      "refused": false,
+      "latencyMs": 1.8146999999999025,
+      "rerankScores": {
+        "doc_eval_notes_v1_001": 0.2434,
+        "doc_eval_notes_v1_006": 0.05,
+        "doc_eval_storage_v1_000": 0.05,
+        "doc_eval_notes_v1_005": 0.05,
+        "doc_eval_storage_v1_002": 0.05,
+        "doc_eval_notes_v1_000": 0.05,
+        "doc_eval_storage_v1_004": 0.05,
+        "doc_eval_notes_v1_003": 0.05,
+        "doc_eval_notes_v1_004": 0.05,
+        "doc_eval_notes_v1_002": 0.05,
+        "doc_eval_storage_v1_003": 0.05,
+        "doc_eval_storage_v1_001": 0.05,
+        "doc_eval_pdf_v1_000": 0.05
+      }
+    },
+    {
+      "id": "q23",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_004",
+        "doc_eval_storage_v1_001"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_001"
+      ],
+      "refused": false,
+      "latencyMs": 1.8799000000001342,
+      "rerankScores": {
+        "doc_eval_notes_v1_001": 0.5334,
+        "doc_eval_notes_v1_000": 0.437,
+        "doc_eval_notes_v1_003": 0.3398,
+        "doc_eval_notes_v1_004": 0.1466,
+        "doc_eval_storage_v1_001": 0.05,
+        "doc_eval_pdf_v1_000": 0.05,
+        "doc_eval_storage_v1_003": 0.05,
+        "doc_eval_notes_v1_006": 0.05,
+        "doc_eval_storage_v1_002": 0.05,
+        "doc_eval_notes_v1_005": 0.05,
+        "doc_eval_storage_v1_004": 0.05,
+        "doc_eval_notes_v1_002": 0.05,
+        "doc_eval_storage_v1_000": 0.05
+      }
+    },
+    {
+      "id": "q24",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_storage_v1_000",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_006",
+        "doc_eval_notes_v1_004",
+        "doc_eval_notes_v1_002"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_storage_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 2.0089000000000397,
+      "rerankScores": {
+        "doc_eval_storage_v1_000": 0.2449,
+        "doc_eval_notes_v1_001": 0.2434,
+        "doc_eval_notes_v1_006": 0.1471,
+        "doc_eval_notes_v1_004": 0.1466,
+        "doc_eval_notes_v1_002": 0.05,
+        "doc_eval_storage_v1_002": 0.05,
+        "doc_eval_notes_v1_005": 0.05,
+        "doc_eval_storage_v1_004": 0.05,
+        "doc_eval_notes_v1_003": 0.05,
+        "doc_eval_storage_v1_003": 0.05,
+        "doc_eval_notes_v1_000": 0.05,
+        "doc_eval_pdf_v1_000": 0.05,
+        "doc_eval_storage_v1_001": 0.05
+      }
+    },
+    {
+      "id": "q25",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_004",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_006"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_001"
+      ],
+      "refused": false,
+      "latencyMs": 1.8337999999998829,
+      "rerankScores": {
+        "doc_eval_notes_v1_001": 0.4399,
+        "doc_eval_notes_v1_000": 0.3288,
+        "doc_eval_notes_v1_004": 0.217,
+        "doc_eval_notes_v1_005": 0.1615,
+        "doc_eval_notes_v1_006": 0.05,
+        "doc_eval_pdf_v1_000": 0.05,
+        "doc_eval_storage_v1_002": 0.05,
+        "doc_eval_storage_v1_004": 0.05,
+        "doc_eval_storage_v1_000": 0.05,
+        "doc_eval_storage_v1_001": 0.05,
+        "doc_eval_storage_v1_003": 0.05,
+        "doc_eval_notes_v1_002": 0.05,
+        "doc_eval_notes_v1_003": 0.05
+      }
+    },
+    {
+      "id": "q26",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_002",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_006"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_002"
+      ],
+      "refused": false,
+      "latencyMs": 1.7850999999998294,
+      "rerankScores": {
+        "doc_eval_notes_v1_002": 0.4733,
+        "doc_eval_notes_v1_001": 0.3324,
+        "doc_eval_notes_v1_005": 0.1913,
+        "doc_eval_notes_v1_000": 0.1913,
+        "doc_eval_notes_v1_006": 0.121,
+        "doc_eval_storage_v1_002": 0.121,
+        "doc_eval_notes_v1_004": 0.1206,
+        "doc_eval_storage_v1_003": 0.1206,
+        "doc_eval_notes_v1_003": 0.1205,
+        "doc_eval_storage_v1_000": 0.05,
+        "doc_eval_pdf_v1_000": 0.05,
+        "doc_eval_storage_v1_004": 0.05,
+        "doc_eval_storage_v1_001": 0.05
+      }
+    },
+    {
+      "id": "q27",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_002",
+        "doc_eval_storage_v1_004",
+        "doc_eval_storage_v1_000",
+        "doc_eval_storage_v1_001",
+        "doc_eval_notes_v1_003"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_002"
+      ],
+      "refused": false,
+      "latencyMs": 1.7868000000000848,
+      "rerankScores": {
+        "doc_eval_notes_v1_002": 0.394,
+        "doc_eval_storage_v1_004": 0.224,
+        "doc_eval_storage_v1_000": 0.2236,
+        "doc_eval_storage_v1_001": 0.2227,
+        "doc_eval_notes_v1_003": 0.222,
+        "doc_eval_storage_v1_002": 0.1364,
+        "doc_eval_notes_v1_005": 0.1361,
+        "doc_eval_storage_v1_003": 0.1361,
+        "doc_eval_notes_v1_001": 0.05,
+        "doc_eval_notes_v1_004": 0.05,
+        "doc_eval_pdf_v1_000": 0.05,
+        "doc_eval_notes_v1_000": 0.05,
+        "doc_eval_notes_v1_006": 0.05
+      }
+    },
+    {
+      "id": "q28",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_002",
+        "doc_eval_notes_v1_004",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_001"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_002"
+      ],
+      "refused": false,
+      "latencyMs": 1.9949999999998909,
+      "rerankScores": {
+        "doc_eval_notes_v1_002": 0.469,
+        "doc_eval_notes_v1_004": 0.2296,
+        "doc_eval_notes_v1_003": 0.2295,
+        "doc_eval_notes_v1_005": 0.1699,
+        "doc_eval_notes_v1_001": 0.1698,
+        "doc_eval_storage_v1_003": 0.1698,
+        "doc_eval_storage_v1_004": 0.1108,
+        "doc_eval_storage_v1_000": 0.1106,
+        "doc_eval_storage_v1_002": 0.1103,
+        "doc_eval_storage_v1_001": 0.1102,
+        "doc_eval_pdf_v1_000": 0.05,
+        "doc_eval_notes_v1_006": 0.05,
+        "doc_eval_notes_v1_000": 0.05
+      }
+    },
+    {
+      "id": "q29",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_002",
+        "doc_eval_storage_v1_000",
+        "doc_eval_notes_v1_003",
+        "doc_eval_storage_v1_004",
+        "doc_eval_notes_v1_005"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_002"
+      ],
+      "refused": false,
+      "latencyMs": 1.9808000000000447,
+      "rerankScores": {
+        "doc_eval_notes_v1_002": 0.5289,
+        "doc_eval_storage_v1_000": 0.1713,
+        "doc_eval_notes_v1_003": 0.1697,
+        "doc_eval_storage_v1_004": 0.1108,
+        "doc_eval_notes_v1_005": 0.11,
+        "doc_eval_storage_v1_003": 0.1099,
+        "doc_eval_storage_v1_001": 0.05,
+        "doc_eval_pdf_v1_000": 0.05,
+        "doc_eval_notes_v1_001": 0.05,
+        "doc_eval_notes_v1_000": 0.05,
+        "doc_eval_storage_v1_002": 0.05,
+        "doc_eval_notes_v1_004": 0.05,
+        "doc_eval_notes_v1_006": 0.05
+      }
+    },
+    {
+      "id": "q30",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_pdf_v1_000"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_pdf_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 0.7216000000000804,
+      "rerankScores": {
+        "doc_eval_pdf_v1_000": 0.7847
+      }
+    },
+    {
+      "id": "q31",
+      "query": "[REDACTED]",
+      "answerable": false,
+      "intent": "retrieve",
+      "hitAt5": false,
+      "recallAt5": 0,
+      "reciprocalRank": 0,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_004",
+        "doc_eval_storage_v1_000",
+        "doc_eval_storage_v1_002"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_005"
+      ],
+      "refused": false,
+      "latencyMs": 3.922800000000052,
+      "rerankScores": {
+        "doc_eval_notes_v1_005": 0.2731,
+        "doc_eval_notes_v1_001": 0.2171,
+        "doc_eval_notes_v1_004": 0.217,
+        "doc_eval_storage_v1_000": 0.1629,
+        "doc_eval_storage_v1_002": 0.1622,
+        "doc_eval_notes_v1_000": 0.1615,
+        "doc_eval_notes_v1_003": 0.1613,
+        "doc_eval_notes_v1_006": 0.1061,
+        "doc_eval_notes_v1_002": 0.1057,
+        "doc_eval_storage_v1_003": 0.05,
+        "doc_eval_storage_v1_004": 0.05,
+        "doc_eval_storage_v1_001": 0.05,
+        "doc_eval_pdf_v1_000": 0.05
+      }
+    },
+    {
+      "id": "q32",
+      "query": "[REDACTED]",
+      "answerable": false,
+      "intent": "retrieve",
+      "hitAt5": false,
+      "recallAt5": 0,
+      "reciprocalRank": 0,
+      "returnedChunkIds": [
+        "doc_eval_storage_v1_002",
+        "doc_eval_notes_v1_002",
+        "doc_eval_storage_v1_004",
+        "doc_eval_notes_v1_004",
+        "doc_eval_notes_v1_006"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_storage_v1_002"
+      ],
+      "refused": false,
+      "latencyMs": 1.8215000000000146,
+      "rerankScores": {
+        "doc_eval_storage_v1_002": 0.05,
+        "doc_eval_notes_v1_002": 0.05,
+        "doc_eval_storage_v1_004": 0.05,
+        "doc_eval_notes_v1_004": 0.05,
+        "doc_eval_notes_v1_006": 0.05,
+        "doc_eval_storage_v1_001": 0.05,
+        "doc_eval_storage_v1_003": 0.05,
+        "doc_eval_notes_v1_005": 0.05,
+        "doc_eval_notes_v1_001": 0.05,
+        "doc_eval_notes_v1_000": 0.05,
+        "doc_eval_pdf_v1_000": 0.05,
+        "doc_eval_storage_v1_000": 0.05,
+        "doc_eval_notes_v1_003": 0.05
+      }
+    },
+    {
+      "id": "q33",
+      "query": "[REDACTED]",
+      "answerable": false,
+      "intent": "retrieve",
+      "hitAt5": false,
+      "recallAt5": 0,
+      "reciprocalRank": 0,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_004",
+        "doc_eval_storage_v1_000",
+        "doc_eval_storage_v1_003",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_001"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_004"
+      ],
+      "refused": false,
+      "latencyMs": 1.6620000000000346,
+      "rerankScores": {
+        "doc_eval_notes_v1_004": 0.05,
+        "doc_eval_storage_v1_000": 0.05,
+        "doc_eval_storage_v1_003": 0.05,
+        "doc_eval_notes_v1_003": 0.05,
+        "doc_eval_notes_v1_001": 0.05,
+        "doc_eval_notes_v1_002": 0.05,
+        "doc_eval_notes_v1_006": 0.05,
+        "doc_eval_notes_v1_005": 0.05,
+        "doc_eval_notes_v1_000": 0.05,
+        "doc_eval_storage_v1_001": 0.05,
+        "doc_eval_pdf_v1_000": 0.05,
+        "doc_eval_storage_v1_002": 0.05,
+        "doc_eval_storage_v1_004": 0.05
+      }
+    },
+    {
+      "id": "q34",
+      "query": "[REDACTED]",
+      "answerable": false,
+      "intent": "retrieve",
+      "hitAt5": false,
+      "recallAt5": 0,
+      "reciprocalRank": 0,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_004",
+        "doc_eval_storage_v1_001",
+        "doc_eval_notes_v1_002"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_005"
+      ],
+      "refused": false,
+      "latencyMs": 1.9321999999999662,
+      "rerankScores": {
+        "doc_eval_notes_v1_005": 0.1699,
+        "doc_eval_notes_v1_003": 0.1697,
+        "doc_eval_notes_v1_004": 0.1697,
+        "doc_eval_storage_v1_001": 0.1102,
+        "doc_eval_notes_v1_002": 0.1099,
+        "doc_eval_notes_v1_001": 0.1099,
+        "doc_eval_storage_v1_004": 0.05,
+        "doc_eval_storage_v1_002": 0.05,
+        "doc_eval_storage_v1_000": 0.05,
+        "doc_eval_storage_v1_003": 0.05,
+        "doc_eval_pdf_v1_000": 0.05,
+        "doc_eval_notes_v1_006": 0.05,
+        "doc_eval_notes_v1_000": 0.05
+      }
+    },
+    {
+      "id": "q35",
+      "query": "[REDACTED]",
+      "answerable": false,
+      "intent": "retrieve",
+      "hitAt5": false,
+      "recallAt5": 0,
+      "reciprocalRank": 0,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_006",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_003"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 2.0072000000000116,
+      "rerankScores": {
+        "doc_eval_notes_v1_000": 0.1149,
+        "doc_eval_notes_v1_001": 0.1148,
+        "doc_eval_notes_v1_006": 0.05,
+        "doc_eval_notes_v1_005": 0.05,
+        "doc_eval_notes_v1_003": 0.05,
+        "doc_eval_storage_v1_001": 0.05,
+        "doc_eval_storage_v1_004": 0.05,
+        "doc_eval_storage_v1_003": 0.05,
+        "doc_eval_storage_v1_002": 0.05,
+        "doc_eval_notes_v1_002": 0.05,
+        "doc_eval_storage_v1_000": 0.05,
+        "doc_eval_pdf_v1_000": 0.05,
+        "doc_eval_notes_v1_004": 0.05
+      }
+    },
+    {
+      "id": "q36",
+      "query": "[REDACTED]",
+      "answerable": false,
+      "intent": "retrieve",
+      "hitAt5": false,
+      "recallAt5": 0,
+      "reciprocalRank": 0,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_001",
+        "doc_eval_storage_v1_000",
+        "doc_eval_notes_v1_002",
+        "doc_eval_notes_v1_006",
+        "doc_eval_notes_v1_000"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_001"
+      ],
+      "refused": false,
+      "latencyMs": 1.8096000000000458,
+      "rerankScores": {
+        "doc_eval_notes_v1_001": 0.1206,
+        "doc_eval_storage_v1_000": 0.05,
+        "doc_eval_notes_v1_002": 0.05,
+        "doc_eval_notes_v1_006": 0.05,
+        "doc_eval_notes_v1_000": 0.05,
+        "doc_eval_storage_v1_003": 0.05,
+        "doc_eval_notes_v1_004": 0.05,
+        "doc_eval_notes_v1_003": 0.05,
+        "doc_eval_storage_v1_002": 0.05,
+        "doc_eval_storage_v1_004": 0.05,
+        "doc_eval_pdf_v1_000": 0.05,
+        "doc_eval_notes_v1_005": 0.05,
+        "doc_eval_storage_v1_001": 0.05
+      }
+    },
+    {
+      "id": "q37",
+      "query": "[REDACTED]",
+      "answerable": false,
+      "intent": "retrieve",
+      "hitAt5": false,
+      "recallAt5": 0,
+      "reciprocalRank": 0,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_004",
+        "doc_eval_storage_v1_002",
+        "doc_eval_storage_v1_004",
+        "doc_eval_notes_v1_002",
+        "doc_eval_storage_v1_001"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_004"
+      ],
+      "refused": false,
+      "latencyMs": 1.7410999999999603,
+      "rerankScores": {
+        "doc_eval_notes_v1_004": 0.05,
+        "doc_eval_storage_v1_002": 0.05,
+        "doc_eval_storage_v1_004": 0.05,
+        "doc_eval_notes_v1_002": 0.05,
+        "doc_eval_storage_v1_001": 0.05,
+        "doc_eval_storage_v1_003": 0.05,
+        "doc_eval_notes_v1_000": 0.05,
+        "doc_eval_notes_v1_006": 0.05,
+        "doc_eval_pdf_v1_000": 0.05,
+        "doc_eval_notes_v1_005": 0.05,
+        "doc_eval_notes_v1_001": 0.05,
+        "doc_eval_storage_v1_000": 0.05,
+        "doc_eval_notes_v1_003": 0.05
+      }
+    },
+    {
+      "id": "q38",
+      "query": "[REDACTED]",
+      "answerable": false,
+      "intent": "retrieve",
+      "hitAt5": false,
+      "recallAt5": 0,
+      "reciprocalRank": 0,
+      "returnedChunkIds": [
+        "doc_eval_pdf_v1_000",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_003",
+        "doc_eval_storage_v1_001",
+        "doc_eval_notes_v1_000"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_pdf_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 2.6342999999999392,
+      "rerankScores": {
+        "doc_eval_pdf_v1_000": 0.05,
+        "doc_eval_notes_v1_001": 0.05,
+        "doc_eval_notes_v1_003": 0.05,
+        "doc_eval_storage_v1_001": 0.05,
+        "doc_eval_notes_v1_000": 0.05,
+        "doc_eval_storage_v1_003": 0.05,
+        "doc_eval_notes_v1_004": 0.05,
+        "doc_eval_notes_v1_005": 0.05,
+        "doc_eval_notes_v1_006": 0.05,
+        "doc_eval_storage_v1_000": 0.05,
+        "doc_eval_storage_v1_004": 0.05,
+        "doc_eval_storage_v1_002": 0.05,
+        "doc_eval_notes_v1_002": 0.05
+      }
+    },
+    {
+      "id": "q39",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "outline",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_002",
+        "doc_eval_notes_v1_002",
+        "doc_eval_notes_v1_002",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_004",
+        "doc_eval_notes_v1_004",
+        "doc_eval_notes_v1_004",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_006"
+      ],
+      "returnedSectionPaths": [
+        "section_1",
+        "section_2",
+        "section_3",
+        "section_4",
+        "section_5",
+        "section_6",
+        "section_7",
+        "section_8",
+        "section_9",
+        "section_10",
+        "section_11",
+        "section_12",
+        "section_13",
+        "section_14",
+        "section_15",
+        "section_16",
+        "section_17",
+        "section_18",
+        "section_19",
+        "section_20"
+      ],
+      "sectionCoverage": 1,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 1.8365999999998621
+    },
+    {
+      "id": "q40",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "outline",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_002",
+        "doc_eval_notes_v1_002",
+        "doc_eval_notes_v1_002",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_004",
+        "doc_eval_notes_v1_004",
+        "doc_eval_notes_v1_004",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_006",
+        "doc_eval_pdf_v1_000",
+        "doc_eval_storage_v1_000",
+        "doc_eval_storage_v1_001",
+        "doc_eval_storage_v1_002",
+        "doc_eval_storage_v1_003",
+        "doc_eval_storage_v1_004"
+      ],
+      "returnedSectionPaths": [
+        "section_1",
+        "section_2",
+        "section_3",
+        "section_4",
+        "section_5",
+        "section_6",
+        "section_7",
+        "section_8",
+        "section_9",
+        "section_10",
+        "section_11",
+        "section_12",
+        "section_13",
+        "section_14",
+        "section_15",
+        "section_16",
+        "section_17",
+        "section_18",
+        "section_19",
+        "section_20"
+      ],
+      "sectionCoverage": 1,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 1.9414999999999054
+    },
+    {
+      "id": "q41",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "outline",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_000",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_001",
+        "doc_eval_notes_v1_002",
+        "doc_eval_notes_v1_002",
+        "doc_eval_notes_v1_002",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_003",
+        "doc_eval_notes_v1_004",
+        "doc_eval_notes_v1_004",
+        "doc_eval_notes_v1_004",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_005",
+        "doc_eval_notes_v1_006",
+        "doc_eval_pdf_v1_000",
+        "doc_eval_storage_v1_000",
+        "doc_eval_storage_v1_001",
+        "doc_eval_storage_v1_002",
+        "doc_eval_storage_v1_003",
+        "doc_eval_storage_v1_004"
+      ],
+      "returnedSectionPaths": [
+        "section_1",
+        "section_2",
+        "section_3",
+        "section_4",
+        "section_5",
+        "section_6",
+        "section_7",
+        "section_8",
+        "section_9",
+        "section_10",
+        "section_11",
+        "section_12",
+        "section_13",
+        "section_14",
+        "section_15",
+        "section_16",
+        "section_17",
+        "section_18",
+        "section_19",
+        "section_20"
+      ],
+      "sectionCoverage": 1,
+      "citedChunkIds": [
+        "doc_eval_notes_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 0.8152999999999793
+    },
+    {
+      "id": "q42",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_storage_v1_000",
+        "doc_eval_storage_v1_001",
+        "doc_eval_storage_v1_004",
+        "doc_eval_storage_v1_002",
+        "doc_eval_storage_v1_003"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_storage_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 1.2006000000001222,
+      "rerankScores": {
+        "doc_eval_storage_v1_000": 0.3778,
+        "doc_eval_storage_v1_001": 0.2454,
+        "doc_eval_storage_v1_004": 0.1815,
+        "doc_eval_storage_v1_002": 0.1152,
+        "doc_eval_storage_v1_003": 0.1148
+      }
+    },
+    {
+      "id": "q43",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_storage_v1_002",
+        "doc_eval_storage_v1_001",
+        "doc_eval_storage_v1_000",
+        "doc_eval_storage_v1_003",
+        "doc_eval_storage_v1_004"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_storage_v1_002"
+      ],
+      "refused": false,
+      "latencyMs": 2.0368000000000848,
+      "rerankScores": {
+        "doc_eval_storage_v1_002": 0.6339,
+        "doc_eval_storage_v1_001": 0.3414,
+        "doc_eval_storage_v1_000": 0.2603,
+        "doc_eval_storage_v1_003": 0.2153,
+        "doc_eval_storage_v1_004": 0.1768,
+        "doc_eval_notes_v1_006": 0.0918,
+        "doc_eval_notes_v1_002": 0.0913,
+        "doc_eval_notes_v1_001": 0.0913,
+        "doc_eval_pdf_v1_000": 0.05,
+        "doc_eval_notes_v1_004": 0.05,
+        "doc_eval_notes_v1_005": 0.05,
+        "doc_eval_notes_v1_003": 0.05,
+        "doc_eval_notes_v1_000": 0.05
+      }
+    },
+    {
+      "id": "q44",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "retrieve",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_storage_v1_004",
+        "doc_eval_storage_v1_003",
+        "doc_eval_storage_v1_000",
+        "doc_eval_storage_v1_002",
+        "doc_eval_storage_v1_001"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": null,
+      "citedChunkIds": [
+        "doc_eval_storage_v1_004"
+      ],
+      "refused": false,
+      "latencyMs": 1.934500000000071,
+      "rerankScores": {
+        "doc_eval_storage_v1_004": 0.6016,
+        "doc_eval_storage_v1_003": 0.4083,
+        "doc_eval_storage_v1_000": 0.2329,
+        "doc_eval_storage_v1_002": 0.2311,
+        "doc_eval_storage_v1_001": 0.2307,
+        "doc_eval_notes_v1_003": 0.1573,
+        "doc_eval_notes_v1_006": 0.1225,
+        "doc_eval_notes_v1_005": 0.1218,
+        "doc_eval_notes_v1_004": 0.1216,
+        "doc_eval_notes_v1_002": 0.1216,
+        "doc_eval_notes_v1_000": 0.0859,
+        "doc_eval_notes_v1_001": 0.0858,
+        "doc_eval_pdf_v1_000": 0.05
+      }
+    },
+    {
+      "id": "q45",
+      "query": "[REDACTED]",
+      "answerable": true,
+      "intent": "outline",
+      "hitAt5": true,
+      "recallAt5": 1,
+      "reciprocalRank": 1,
+      "returnedChunkIds": [
+        "doc_eval_storage_v1_000",
+        "doc_eval_storage_v1_001",
+        "doc_eval_storage_v1_002",
+        "doc_eval_storage_v1_003",
+        "doc_eval_storage_v1_004"
+      ],
+      "returnedSectionPaths": [],
+      "sectionCoverage": 1,
+      "pageCoverage": 1,
+      "citedChunkIds": [
+        "doc_eval_storage_v1_000"
+      ],
+      "refused": false,
+      "latencyMs": 0.518500000000131
+    }
+  ]
+}
